@@ -1,0 +1,233 @@
+{
+	"info": {
+		"_postman_id": "da3409d7-b7c7-4592-9d25-44e66e7d3cbe",
+		"name": "AutomatedPros",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "4792757"
+	},
+	"item": [
+		{
+			"name": "Authentication",
+			"item": [
+				{
+					"name": "login",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "x-api-key",
+								"value": "fA!Mk5eFL61pcE6XaNiP3F?EaVUv?vf/L0ZQgVdws3ZcOqL76Z22D7m4GFh9LQ47",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "email",
+									"value": "admin@admin.com",
+									"type": "text"
+								},
+								{
+									"key": "password",
+									"value": "12345678",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{HOST}}/login",
+							"host": [
+								"{{HOST}}"
+							],
+							"path": [
+								"login"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "register",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "x-api-key",
+								"value": "fA!Mk5eFL61pcE6XaNiP3F?EaVUv?vf/L0ZQgVdws3ZcOqL76Z22D7m4GFh9LQ47",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": [
+								{
+									"key": "name",
+									"value": "Ahmad AlShugairi",
+									"type": "text"
+								},
+								{
+									"key": "email",
+									"value": "ahmadalshugairi8@gmail.com",
+									"type": "text"
+								},
+								{
+									"key": "password",
+									"value": "12345678",
+									"type": "text"
+								},
+								{
+									"key": "password_confirmation",
+									"value": "12345678",
+									"type": "text"
+								},
+								{
+									"key": "phone",
+									"value": "01007574516",
+									"type": "text"
+								},
+								{
+									"key": "role",
+									"value": "admin",
+									"description": "admin,organizer,customer",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "{{HOST}}/register",
+							"host": [
+								"{{HOST}}"
+							],
+							"path": [
+								"register"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "logout",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{TOKEN}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "POST",
+						"header": [
+							{
+								"key": "x-api-key",
+								"value": "fA!Mk5eFL61pcE6XaNiP3F?EaVUv?vf/L0ZQgVdws3ZcOqL76Z22D7m4GFh9LQ47",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "formdata",
+							"formdata": []
+						},
+						"url": {
+							"raw": "{{HOST}}/logout",
+							"host": [
+								"{{HOST}}"
+							],
+							"path": [
+								"logout"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "Events",
+			"item": [
+				{
+					"name": "index",
+					"request": {
+						"auth": {
+							"type": "bearer",
+							"bearer": [
+								{
+									"key": "token",
+									"value": "{{TOKEN}}",
+									"type": "string"
+								}
+							]
+						},
+						"method": "GET",
+						"header": [],
+						"url": {
+							"raw": "{{HOST}}/events",
+							"host": [
+								"{{HOST}}"
+							],
+							"path": [
+								"events"
+							]
+						}
+					},
+					"response": [
+						{
+							"name": "index",
+							"originalRequest": {
+								"method": "GET",
+								"header": [],
+								"url": {
+									"raw": "{{HOST}}/events",
+									"host": [
+										"{{HOST}}"
+									],
+									"path": [
+										"events"
+									]
+								}
+							},
+							"status": "OK",
+							"code": 200,
+							"_postman_previewlanguage": null,
+							"header": [
+								{
+									"key": "Server",
+									"value": "nginx/1.24.0 (Ubuntu)"
+								},
+								{
+									"key": "Content-Type",
+									"value": "application/json"
+								},
+								{
+									"key": "Transfer-Encoding",
+									"value": "chunked"
+								},
+								{
+									"key": "Connection",
+									"value": "keep-alive"
+								},
+								{
+									"key": "Cache-Control",
+									"value": "no-cache, private"
+								},
+								{
+									"key": "Date",
+									"value": "Mon, 27 Oct 2025 17:19:46 GMT"
+								},
+								{
+									"key": "Access-Control-Allow-Origin",
+									"value": "*"
+								}
+							],
+							"cookie": [],
+							"body": "{\n    \"status\": 200,\n    \"message\": \"Request successfully\",\n    \"data\": [\n        {\n            \"id\": 58,\n            \"title\": \"Sed assumenda velit.\",\n            \"description\": \"Sed aut est earum omnis culpa qui. Quae asperiores neque sed. Nobis vel et voluptatem quod officiis deserunt. Dolorum autem quas sit rerum in ut eaque.\",\n            \"date\": \"2025-12-14T07:31:45.000000Z\",\n            \"location\": \"8318 Ford Squares\\nO'Connerberg, VA 42711-0703\",\n            \"creator\": {\n                \"id\": 114,\n                \"name\": \"Ms. Flo Hoppe\",\n                \"email\": \"doyle.wilfredo@example.com\",\n                \"phone\": \"1-810-512-5762\"\n            }\n        },\n        {\n            \"id\": 57,\n            \"title\": \"Molestiae aut id tenetur.\",\n            \"description\": \"Inventore dolorem consequatur nulla molestiae qui enim. Assumenda rerum vel odit est quia ex. Dolorem incidunt esse accusamus cupiditate accusantium eveniet porro sequi.\",\n            \"date\": \"2026-01-31T03:57:02.000000Z\",\n            \"location\": \"83885 Wolf Stream\\nJacobsonton, WI 34114\",\n            \"creator\": {\n                \"id\": 112,\n                \"name\": \"Nikolas Kuphal\",\n                \"email\": \"albert79@example.net\",\n                \"phone\": \"1-651-753-0044\"\n            }\n        },\n        {\n            \"id\": 56,\n            \"title\": \"Animi at facilis et.\",\n            \"description\": \"Laborum repudiandae quia vel facilis. Illo fuga cupiditate illum vel dolorum et dolorum unde.\",\n            \"date\": \"2026-06-04T06:54:54.000000Z\",\n            \"location\": \"98302 Karelle Cliff\\nEast Malachiborough, CT 12831\",\n            \"creator\": {\n                \"id\": 110,\n                \"name\": \"Prof. Abel Greenfelder\",\n                \"email\": \"demarco85@example.org\",\n                \"phone\": \"+1-660-614-5499\"\n            }\n        },\n        {\n            \"id\": 55,\n            \"title\": \"Molestiae alias rerum.\",\n            \"description\": \"Aut recusandae non sunt exercitationem possimus temporibus sit. Molestias est ullam dolore quam. Tempora voluptatem voluptate pariatur iste quae porro.\",\n            \"date\": \"2026-04-14T23:30:11.000000Z\",\n            \"location\": \"492 Schiller Light Apt. 655\\nSouth Ophelia, IA 92356-3954\",\n            \"creator\": {\n                \"id\": 108,\n                \"name\": \"Dr. Arnoldo Torphy\",\n                \"email\": \"ashly45@example.org\",\n                \"phone\": \"+1-351-980-4284\"\n            }\n        },\n        {\n            \"id\": 54,\n            \"title\": \"Est incidunt quia fugit.\",\n            \"description\": \"Sed amet nam molestiae voluptatum. Fugit explicabo fugiat qui. Ea est consequuntur omnis qui. Quia quibusdam beatae aut deserunt optio.\",\n            \"date\": \"2026-03-25T17:34:23.000000Z\",\n            \"location\": \"8290 Abshire Plains Suite 205\\nMicheleland, AL 09042-1394\",\n            \"creator\": {\n                \"id\": 106,\n                \"name\": \"Queen Schuppe\",\n                \"email\": \"haylie.zieme@example.com\",\n                \"phone\": \"(737) 896-0847\"\n            }\n        },\n        {\n            \"id\": 53,\n            \"title\": \"Dignissimos deserunt repudiandae.\",\n            \"description\": \"Ullam et qui perferendis. Sit eveniet et eum voluptatem in. Quo laboriosam quo ut ut voluptatem dignissimos consequatur ut.\",\n            \"date\": \"2026-09-08T12:31:19.000000Z\",\n            \"location\": \"47971 Green Plain Suite 975\\nGusside, NY 83396\",\n            \"creator\": {\n                \"id\": 104,\n                \"name\": \"Prof. Enrico Treutel\",\n                \"email\": \"diego24@example.com\",\n                \"phone\": \"+1.559.806.3059\"\n            }\n        },\n        {\n            \"id\": 52,\n            \"title\": \"Et ad veniam molestiae.\",\n            \"description\": \"Deleniti fuga voluptatem ratione et. Quo temporibus dolores aut expedita quia. Facilis similique aliquam accusamus voluptatem natus illum. Minima magnam est et optio blanditiis magni.\",\n            \"date\": \"2026-09-06T11:01:30.000000Z\",\n            \"location\": \"86695 Raheem Island Apt. 340\\nEast Othaberg, MT 43139\",\n            \"creator\": {\n                \"id\": 102,\n                \"name\": \"Dr. Ethan Bednar MD\",\n                \"email\": \"yvette17@example.com\",\n                \"phone\": \"217.819.1304\"\n            }\n        },\n        {\n            \"id\": 51,\n            \"title\": \"Repellendus possimus vel ut.\",\n            \"description\": \"Labore quis aliquam enim. Provident quia rerum facilis qui quas inventore. Nostrum dolor praesentium sapiente error quia omnis. Tempore molestias ea reprehenderit quis.\",\n            \"date\": \"2026-03-22T20:54:22.000000Z\",\n            \"location\": \"17249 Arthur Mill\\nHughton, SD 08071-7706\",\n            \"creator\": {\n                \"id\": 100,\n                \"name\": \"Camille Effertz\",\n                \"email\": \"mose45@example.net\",\n                \"phone\": \"219.976.9639\"\n            }\n        },\n        {\n            \"id\": 50,\n            \"title\": \"Eligendi non odit.\",\n            \"description\": \"Debitis et et repellendus rerum accusantium aut. Numquam fugiat et velit eum. Voluptas ab nihil sit.\",\n            \"date\": \"2026-06-03T21:48:51.000000Z\",\n            \"location\": \"988 Kristy Key Suite 934\\nMarcelinoland, ME 48496-5979\",\n            \"creator\": {\n                \"id\": 98,\n                \"name\": \"Franco Corkery Jr.\",\n                \"email\": \"gosinski@example.com\",\n                \"phone\": \"+1 (520) 645-2008\"\n            }\n        },\n        {\n            \"id\": 49,\n            \"title\": \"Nihil id accusamus pariatur.\",\n            \"description\": \"Est ipsum ab ut eligendi animi nam. Blanditiis illo consequuntur id delectus consequatur fuga maxime. Nihil ut maiores animi vel qui fugiat. Reprehenderit iusto est non eum possimus.\",\n            \"date\": \"2026-05-05T11:07:02.000000Z\",\n            \"location\": \"87093 Lind Stravenue Suite 326\\nBartolettiburgh, MT 30158-4725\",\n            \"creator\": {\n                \"id\": 96,\n                \"name\": \"Shemar Smith MD\",\n                \"email\": \"kaylie21@example.com\",\n                \"phone\": \"980-903-5649\"\n            }\n        },\n        {\n            \"id\": 48,\n            \"title\": \"Dolor nisi qui corrupti.\",\n            \"description\": \"Tenetur quibusdam quia asperiores occaecati est corrupti. Voluptate occaecati commodi hic. Velit asperiores atque voluptates quisquam. Dicta adipisci dicta repellat suscipit quisquam ullam.\",\n            \"date\": \"2026-01-24T14:33:13.000000Z\",\n            \"location\": \"51376 Schuppe View\\nBodeborough, IN 64945-6037\",\n            \"creator\": {\n                \"id\": 94,\n                \"name\": \"Casper Cormier\",\n                \"email\": \"lyda42@example.net\",\n                \"phone\": \"304-347-6229\"\n            }\n        },\n        {\n            \"id\": 47,\n            \"title\": \"Rerum consequatur commodi ut et.\",\n            \"description\": \"Suscipit consectetur ea incidunt eveniet. Nobis porro sit quo rerum. Eos vel explicabo in. Et quibusdam veritatis sint.\",\n            \"date\": \"2026-04-08T00:17:42.000000Z\",\n            \"location\": \"13703 Schowalter River\\nEast Philip, CO 76570-8091\",\n            \"creator\": {\n                \"id\": 92,\n                \"name\": \"Bernadette Stamm\",\n                \"email\": \"mariana28@example.com\",\n                \"phone\": \"1-915-298-7417\"\n            }\n        },\n        {\n            \"id\": 46,\n            \"title\": \"Qui at rerum.\",\n            \"description\": \"Vitae iure quia et eveniet et molestiae. Cumque dolorum dolor quae incidunt culpa quaerat. Rerum numquam a inventore odio delectus velit rerum rerum.\",\n            \"date\": \"2026-09-23T06:44:16.000000Z\",\n            \"location\": \"1683 Fadel Cliff Suite 817\\nNew Thomasstad, DE 60323\",\n            \"creator\": {\n                \"id\": 90,\n                \"name\": \"Obie Heaney\",\n                \"email\": \"lambert.stoltenberg@example.org\",\n                \"phone\": \"(743) 582-4751\"\n            }\n        },\n        {\n            \"id\": 45,\n            \"title\": \"Voluptatem aut aut.\",\n            \"description\": \"Distinctio animi inventore atque omnis odio sint asperiores adipisci. Est nihil distinctio iste est. Neque dolores sunt et sunt reiciendis pariatur nam. Quia est id ab veritatis soluta.\",\n            \"date\": \"2026-10-21T12:05:12.000000Z\",\n            \"location\": \"709 Yadira Parkway\\nNew Jazmynmouth, AZ 41675-7895\",\n            \"creator\": {\n                \"id\": 88,\n                \"name\": \"Eldred Howe\",\n                \"email\": \"ebba.wisoky@example.com\",\n                \"phone\": \"(804) 947-2936\"\n            }\n        },\n        {\n            \"id\": 44,\n            \"title\": \"Veniam tempore autem.\",\n            \"description\": \"Nam iusto eligendi aut veniam. Et deleniti voluptatibus est vitae. Possimus est veritatis aut vel labore. Deleniti fugit officia eaque animi.\",\n            \"date\": \"2026-08-17T23:52:48.000000Z\",\n            \"location\": \"86735 Pfannerstill Neck Suite 639\\nWest Lucile, HI 89417-5801\",\n            \"creator\": {\n                \"id\": 86,\n                \"name\": \"Theresia Schowalter\",\n                \"email\": \"zack.mcglynn@example.org\",\n                \"phone\": \"225-972-4631\"\n            }\n        },\n        {\n            \"id\": 43,\n            \"title\": \"Asperiores dolores qui esse impedit.\",\n            \"description\": \"Cumque quia dolorem dolores. Cumque sunt officia hic voluptatem corporis voluptas. Odio iure vitae atque aut placeat et incidunt porro. Quos aut alias occaecati voluptatem quibusdam.\",\n            \"date\": \"2026-08-08T09:41:30.000000Z\",\n            \"location\": \"365 Christopher Estates\\nLinneaville, TN 77719\",\n            \"creator\": {\n                \"id\": 84,\n                \"name\": \"Zaria Raynor\",\n                \"email\": \"ojones@example.com\",\n                \"phone\": \"(564) 812-5032\"\n            }\n        },\n        {\n            \"id\": 42,\n            \"title\": \"Eaque id id vero.\",\n            \"description\": \"Qui illo aut qui quo minus consequatur quia. In aut iusto asperiores fuga. Ipsum ut maiores ipsum repellat est harum.\",\n            \"date\": \"2026-03-14T19:35:24.000000Z\",\n            \"location\": \"584 Kreiger Street\\nPort Jessy, WV 42744-4780\",\n            \"creator\": {\n                \"id\": 82,\n                \"name\": \"Quinton Volkman\",\n                \"email\": \"bechtelar.ada@example.org\",\n                \"phone\": \"+1-623-662-5171\"\n            }\n        },\n        {\n            \"id\": 41,\n            \"title\": \"In omnis ut repellat.\",\n            \"description\": \"A aut eum magnam maiores fuga perferendis. Accusantium molestias vero libero quia quidem odio. Iusto quam qui et modi nisi nam quibusdam. Aspernatur in modi esse est et. Deserunt ut consequatur quos omnis repellat autem.\",\n            \"date\": \"2026-09-17T18:59:50.000000Z\",\n            \"location\": \"987 Nikolaus Oval\\nFreedatown, IA 38536-1085\",\n            \"creator\": {\n                \"id\": 80,\n                \"name\": \"Zella Toy\",\n                \"email\": \"jaquan63@example.com\",\n                \"phone\": \"+1 (351) 839-9715\"\n            }\n        },\n        {\n            \"id\": 40,\n            \"title\": \"Vel nihil cum.\",\n            \"description\": \"Minus et quia nihil voluptates nam tempore aut nisi. Rerum quis voluptatum voluptatem et in qui ea iure. Veritatis et dolor assumenda rem eum eius omnis. Consectetur dolores culpa optio tenetur ad porro. Ex quidem aspernatur assumenda et sed aspernatur.\",\n            \"date\": \"2026-08-22T20:06:19.000000Z\",\n            \"location\": \"1757 King Hill\\nIdellatown, MD 12168\",\n            \"creator\": {\n                \"id\": 78,\n                \"name\": \"Mr. Keegan Rohan IV\",\n                \"email\": \"rosalee07@example.org\",\n                \"phone\": \"(539) 691-9278\"\n            }\n        },\n        {\n            \"id\": 39,\n            \"title\": \"Quia sunt molestias.\",\n            \"description\": \"Recusandae ut illo voluptatum ad. Modi incidunt odit deserunt voluptatem sapiente optio. Asperiores voluptates sunt quo dolorem officia atque. Sit non et rerum molestias veritatis molestias.\",\n            \"date\": \"2026-05-17T10:02:00.000000Z\",\n            \"location\": \"82219 Conroy Stream\\nPort Aileen, AL 84576-6738\",\n            \"creator\": {\n                \"id\": 76,\n                \"name\": \"Mohammad Sipes\",\n                \"email\": \"leanne.krajcik@example.com\",\n                \"phone\": \"917-284-4859\"\n            }\n        },\n        {\n            \"id\": 38,\n            \"title\": \"Officiis quaerat.\",\n            \"description\": \"Sit accusamus molestias hic iste harum quidem. Perferendis porro qui enim iste explicabo deserunt qui. Consequatur praesentium et doloribus iste.\",\n            \"date\": \"2025-11-04T06:34:56.000000Z\",\n            \"location\": \"88986 DuBuque Parks\\nManteborough, WA 74993\",\n            \"creator\": {\n                \"id\": 74,\n                \"name\": \"Miss Althea Bradtke I\",\n                \"email\": \"juliet53@example.org\",\n                \"phone\": \"+19069871945\"\n            }\n        },\n        {\n            \"id\": 37,\n            \"title\": \"Tempora et libero.\",\n            \"description\": \"Quia nihil sunt repellendus dolor alias cum. Ipsum quia suscipit iusto ut sapiente. Ut molestiae eum nulla alias.\",\n            \"date\": \"2025-12-09T23:46:22.000000Z\",\n            \"location\": \"1900 Effertz Mission\\nLake Coryview, RI 04730\",\n            \"creator\": {\n                \"id\": 72,\n                \"name\": \"Magdalena Erdman\",\n                \"email\": \"vroberts@example.net\",\n                \"phone\": \"1-240-907-8471\"\n            }\n        },\n        {\n            \"id\": 36,\n            \"title\": \"Ratione minima porro voluptates et.\",\n            \"description\": \"Eos voluptatem qui dolorum nobis. Unde eum quidem consequatur dignissimos sit numquam. Ullam sit illo maiores nam minus deleniti. Eum provident modi tenetur dignissimos deserunt sed sint velit.\",\n            \"date\": \"2026-04-19T07:08:19.000000Z\",\n            \"location\": \"23366 Alta Common\\nNew Destineyburgh, DC 81834\",\n            \"creator\": {\n                \"id\": 70,\n                \"name\": \"Evelyn Wolf\",\n                \"email\": \"zkutch@example.net\",\n                \"phone\": \"(629) 472-9884\"\n            }\n        },\n        {\n            \"id\": 35,\n            \"title\": \"Totam qui consequuntur numquam.\",\n            \"description\": \"Sed sint reprehenderit optio dicta. Quam maiores fugit quae inventore rerum. Vero omnis similique est sint nostrum quis.\",\n            \"date\": \"2026-04-27T07:20:54.000000Z\",\n            \"location\": \"246 Elsa Track\\nManteville, NC 67950-9682\",\n            \"creator\": {\n                \"id\": 68,\n                \"name\": \"Mose Mante\",\n                \"email\": \"ebernier@example.org\",\n                \"phone\": \"956-246-6803\"\n            }\n        }\n    ],\n    \"pagination\": {\n        \"total\": 58,\n        \"per_page\": 24,\n        \"current_page\": 1,\n        \"last_page\": 3,\n        \"from\": 1,\n        \"to\": 24\n    }\n}"
+						}
+					]
+				}
+			]
+		}
+	]
+}
